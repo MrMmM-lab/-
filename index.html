@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บัญชีรายรับ-รายจ่าย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>บัญชีรายรับ-รายจ่าย</h1>
+        
+        <div class="balance-container">
+            <h2>ยอดคงเหลือ</h2>
+            <div class="balance" id="balance">฿0.00</div>
+        </div>
+
+        <div class="summary-container">
+            <div class="income-box">
+                <h3>รายรับ</h3>
+                <p id="income-total">฿0.00</p>
+            </div>
+            <div class="expense-box">
+                <h3>รายจ่าย</h3>
+                <p id="expense-total">฿0.00</p>
+            </div>
+            <div class="savings-box">
+                <h3>เงินเก็บ</h3>
+                <p id="savings-total">฿0.00</p>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h3>เพิ่มรายการใหม่</h3>
+            <form id="transaction-form">
+                <div class="form-group">
+                    <label for="description">รายการ</label>
+                    <input type="text" id="description" placeholder="ระบุรายการ" required>
+                </div>
+                <div class="form-group">
+                    <label for="amount">จำนวนเงิน</label>
+                    <input type="number" id="amount" placeholder="ระบุจำนวนเงิน" required>
+                </div>
+                <div class="form-group">
+                    <label for="type">ประเภท</label>
+                    <select id="type" required>
+                        <option value="income">รายรับ</option>
+                        <option value="expense">รายจ่าย</option>
+                        <option value="savings">เงินเก็บ</option>
+                    </select>
+                </div>
+                <button type="submit">เพิ่มรายการ</button>
+            </form>
+        </div>
+
+        <div class="history-container">
+            <div class="history-header">
+                <h3>ประวัติรายการ</h3>
+                <div class="month-selector">
+                    <label for="month-select">เลือกเดือน:</label>
+                    <select id="month-select">
+                        <option value="all">ทั้งหมด</option>
+                    </select>
+                </div>
+            </div>
+            <div class="month-summary" id="month-summary">
+                <div class="month-total income">
+                    <span>รายรับรวม:</span>
+                    <span id="month-income">฿0.00</span>
+                </div>
+                <div class="month-total expense">
+                    <span>รายจ่ายรวม:</span>
+                    <span id="month-expense">฿0.00</span>
+                </div>
+                <div class="month-total savings">
+                    <span>เงินเก็บรวม:</span>
+                    <span id="month-savings">฿0.00</span>
+                </div>
+            </div>
+            <ul id="transaction-list"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    <!-- About Section -->
+  <section class="about">
+    <h2>เกี่ยวกับเว็บ</h2>
+    <div class="about-content">
+      <p>
+        เว็บนี้จัดทำโดย เจี๊ยวหมู ทำขึ้นมาทำไมไม่รู้55555555 ลองเอาไปใช้เบิ่งจัดเดือนหนึ่ง ว่าการเก็บเงินจะดีขึ้นบ่
+      </p>
+    </div>
+  </section>
+</body>
+</html>
